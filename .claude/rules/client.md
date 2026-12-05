@@ -1,7 +1,7 @@
 ---
 description: Shared helper layering and fail-closed invariants
 paths:
-  - "scripts/**/*.py"
+  - "scripts/client.sh"
   - "tests/test_client.py"
 ---
 
